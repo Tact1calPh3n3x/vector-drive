@@ -43,3 +43,7 @@ The **Vector Craft** is a symmetrical, spherical flight vehicle powered by a **V
 ---
 
 *Authored and published by **Phoenix** on December 26, 2026, to establish public conceptual priority for the **Vector Craft** and **Vector Drive / Engine** architecture.*
+
+## National & Research Collaboration Notice
+This conceptual architecture was conceived in Romania and is openly shared to encourage research, feasibility studies, and experimental development by Romanian aerospace institutions, universities, and national defense research agencies, subject to attribution of original conceptual authorship to **Tact1calPh3n3x / Phoenix**.
+
